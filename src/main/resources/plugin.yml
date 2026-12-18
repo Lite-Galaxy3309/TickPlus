@@ -1,0 +1,37 @@
+name: TickPlus
+version: '1.0.0'
+main: com.minecraftwork.tickplus.TickPlusPlugin
+api-version: '1.20'
+authors: [Minecraft-Work]
+description: 通过 /tick 指令加速随机刻速度与时间流逝 (Paper 1.20.1)
+website: https://papermc.io
+
+commands:
+  tick:
+    description: 调整随机刻速度与时间流逝倍率
+    usage: /tick help
+    permission: tickplus.use
+    permission-message: §c你没有权限使用该指令。
+    aliases: [tickplus, tplus, acceltick]
+
+permissions:
+  tickplus.use:
+    description: 允许使用 /tick 指令(默认给予所有子权限)
+    default: op
+    children:
+      tickplus.rate: true
+      tickplus.time: true
+      tickplus.status: true
+      tickplus.reset: true
+  tickplus.rate:
+    description: 允许修改随机刻速度 (/tick rate)
+    default: op
+  tickplus.time:
+    description: 允许修改时间流逝倍率 (/tick time)
+    default: op
+  tickplus.status:
+    description: 允许查看当前状态 (/tick status)
+    default: op
+  tickplus.reset:
+    description: 允许一键恢复默认 (/tick reset)
+    default: op

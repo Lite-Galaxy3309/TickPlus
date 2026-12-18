@@ -1,0 +1,24 @@
+# ============================================================
+#  TickPlus 配置文件 (Paper 1.20.1)
+#  修改后执行 /tick reload 或重启服务器生效
+# ============================================================
+
+# /tick rate default 恢复到的随机刻速度。
+# 原版默认值为 3(即 Minecraft 的 randomTickSpeed 游戏规则默认值)。
+default-random-tick-speed: 3
+
+# /tick time default 恢复到的时间流逝倍率。1.0 = 原版速度(不加速)。
+default-time-multiplier: 1.0
+
+# 允许设置的最大时间流逝倍率。
+# 例: 60.0 表示 1 分钟走完原版 1 小时的世界时间(现实 1 秒 = 世界 60 秒)。
+max-time-multiplier: 1000.0
+
+# 允许设置的最大随机刻速度。数值过大(例如 >1000)可能导致服务器卡顿甚至崩溃。
+max-random-tick-speed: 100000
+
+# 插件被卸载 / 服务器关闭时, 是否自动把随机刻速度恢复为默认值。
+restore-on-disable: true
+
+# 是否在控制台输出每一次的修改记录。
+log-changes: true
